@@ -1,0 +1,5 @@
+{
+  "name": "The Artisan Roast",
+  "description": "A modern and elegant single-page website for a fictional cafe called 'The Artisan Roast'. It features a dynamic menu generation powered by Gemini, showcasing coffee, pastries, and the cafe's ambiance.",
+  "requestFramePermissions": []
+}
